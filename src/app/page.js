@@ -35,10 +35,10 @@ export default function Home() {
       <div className="bg-indigo-700 text-white shadow-lg">
         <div className="max-w-7xl mx-auto px-6 py-20 text-center">
           <h1 className="text-4xl md:text-6xl font-extrabold tracking-tight mb-4">
-            UniLend Marketplace
+            Resourcify Marketplace
           </h1>
           <p className="text-indigo-100 text-lg md:text-xl mb-10 max-w-2xl mx-auto font-light">
-            The official platform for students to borrow and share resources.
+            The platform for students to borrow and share resources.
           </p>
 
           <div className="max-w-lg mx-auto relative">
